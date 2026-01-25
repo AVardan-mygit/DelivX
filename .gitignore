@@ -8,13 +8,12 @@ npm-debug.log
 
 # Секреты и ключи
 .env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
+.env.*
 google-service-account*.json
+firebase-adminsdk*.json
 *.p8
 *.p12
+*.pem
 *.key
 *.keystore
 *.jks
@@ -27,10 +26,12 @@ android/.gradle/
 android/app/build/
 ios/Pods/
 
+# CI / инструменты
+coverage/
+.vscode/
+.idea/
+
 # Другие
 .DS_Store
 Thumbs.db
 *.tmp
-
-# Google service accounts (секреты!)
-google-service-account*.json
