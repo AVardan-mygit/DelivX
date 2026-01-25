@@ -1,1 +1,36 @@
+# Node.js / Expo
+node_modules/
+.expo/
+.expo-shared/
+yarn-error.log
+npm-debug.log
+*.log
+
+# Секреты и ключи
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+google-service-account*.json
+*.p8
+*.p12
+*.key
+*.keystore
+*.jks
+
+# Сборка и временные файлы
+dist/
+build/
+ios/build/
+android/.gradle/
+android/app/build/
+ios/Pods/
+
+# Другие
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Google service accounts (секреты!)
 google-service-account*.json
