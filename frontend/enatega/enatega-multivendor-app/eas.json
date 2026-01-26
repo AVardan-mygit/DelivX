@@ -1,4 +1,7 @@
 {
+  "cli": {
+    "version": ">= 0.43.0"
+  },
   "build": {
     "development": {
       "developmentClient": true,
@@ -12,7 +15,6 @@
       }
     },
     "staging": {
-      "developmentClient": false,
       "channel": "staging",
       "distribution": "internal",
       "android": {
@@ -26,17 +28,14 @@
   "submit": {
     "production": {
       "android": {
-        "serviceAccountKeyPath": "./google-service-account.json",
         "track": "production"
       },
       "ios": {
-        "appleId": "sharan.gohar@icloud.com",
-        "ascAppId": "1526488093",
-        "appleTeamId": "GDFK7MVY6P"
+        // Удалите реальные данные или используйте EAS secrets
+        "appleId": "YOUR_APPLE_ID",
+        "ascAppId": "YOUR_ASC_APP_ID",
+        "appleTeamId": "YOUR_TEAM_ID"
       }
     }
-  },
-  "cli": {
-    "version": ">= 0.43.0"
   }
 }
