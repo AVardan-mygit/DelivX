@@ -1,4 +1,4 @@
-# Node.js / Expo
+# Node / Expo / React Native
 node_modules/
 .expo/
 .expo-shared/
@@ -6,14 +6,12 @@ yarn-error.log
 npm-debug.log
 *.log
 
-# Секреты и ключи
+# Секреты и ключи (очень важно!)
 .env
-.env.*
+.env.local
 google-service-account*.json
-firebase-adminsdk*.json
 *.p8
 *.p12
-*.pem
 *.key
 *.keystore
 *.jks
@@ -26,12 +24,7 @@ android/.gradle/
 android/app/build/
 ios/Pods/
 
-# CI / инструменты
-coverage/
-.vscode/
-.idea/
-
-# Другие
+# Другое
 .DS_Store
 Thumbs.db
 *.tmp
